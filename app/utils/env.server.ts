@@ -9,7 +9,10 @@ const schema = z
     DATABASE_URL: z.string().min(1),
     DEV_HOST_URL: z.string().optional(),
     PROD_HOST_URL: z.string().optional(),
+    EMAIL_PROVIDER: z.enum(['resend', 'sequenzy']).optional(),
+    EMAIL_FROM: z.string().optional(),
     RESEND_API_KEY: z.string().optional(),
+    SEQUENZY_API_KEY: z.string().optional(),
     GITHUB_CLIENT_ID: z.string().optional(),
     GITHUB_CLIENT_SECRET: z.string().optional(),
     STRIPE_SECRET_KEY: z.string().optional(),
@@ -34,8 +37,10 @@ const schema = z
       }
     }
     if (env.MOCK_SERVICES !== 'true') {
+      const emailKey =
+        env.EMAIL_PROVIDER === 'sequenzy' ? 'SEQUENZY_API_KEY' : 'RESEND_API_KEY'
       for (const key of [
-        'RESEND_API_KEY',
+        emailKey,
         'STRIPE_SECRET_KEY',
         'STRIPE_WEBHOOK_ENDPOINT',
       ] as const) {
