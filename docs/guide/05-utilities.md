@@ -13,7 +13,7 @@ Constants are a way to store values that are used throughout the application. Th
 
 Hooks are a way to reuse logic across components. They are defined in the `/utils/hooks` directory. Some of the hooks that are available are:
 
-- `useDoubleCheck`: A hook to confirm user actions, like deleting a record. (Original Source: [Epic Stack](github.com/epicweb-dev/epic-stack))
+- `useDoubleCheck`: A hook to confirm user actions, like deleting a record. (Original Source: [Epic Stack](https://github.com/epicweb-dev/epic-stack))
 - `useInterval`: A hook to run a function at a specified interval.
 - `useNonce`: A hook to generate a nonce value.
 - `useRequestInfo`: A hook that returns the request information from the `root` loader.
