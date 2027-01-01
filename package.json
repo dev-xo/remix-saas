@@ -84,7 +84,7 @@
     "@vitest/coverage-v8": "5.1.0",
     "autoprefixer": "10.6.2",
     "eslint": "^9.39.5",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "7.1.1",
     "globals": "17.14.0",
